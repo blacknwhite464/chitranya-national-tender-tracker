@@ -4,7 +4,9 @@ const targets = [
   { id: "ppmo-egp", url: "https://bolpatra.gov.np/", timeoutMs: 20000 },
   { id: "ppmo-bid-notices", url: "https://ppmo.gov.np/category/bid-notices/", timeoutMs: 15000 },
   { id: "ppmo", url: "https://ppmo.gov.np/", timeoutMs: 15000 },
-  { id: "dmpc-auctions", url: "https://dmpc.moha.gov.np/en/page/notice", timeoutMs: 15000 }
+  { id: "dmpc-auctions", url: "https://dmpc.moha.gov.np/en/page/notice", timeoutMs: 15000 },
+  { id: "nepal-gov-tenders", url: "https://nepal.gov.np/?department=Tender", timeoutMs: 15000 },
+  { id: "department-of-roads", url: "https://www.dor.gov.np/dorfcb", timeoutMs: 20000 }
 ];
 
 const results = [];
