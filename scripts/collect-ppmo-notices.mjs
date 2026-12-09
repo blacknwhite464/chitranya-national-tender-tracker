@@ -26,7 +26,9 @@ async function getPage(url) {
     redirect: "follow"
   });
   if (!response.ok) throw new Error("HTTP " + response.status + " for " + url);
-  return { html: await response.text(), finalUrl: response.url };
+  // PPMO pages contain Nepali UTF-8 text; force UTF-8 instead of trusting a possibly incorrect charset header.
+  const html = new TextDecoder("utf-8").decode(await response.arrayBuffer());
+  return { html, finalUrl: response.url };
 }
 
 const found = new Map();
