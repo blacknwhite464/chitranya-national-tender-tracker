@@ -1,0 +1,1 @@
+import SitePage from "@/components/SitePage"; export default function Sources(){return <SitePage mode="sources"/>;}
