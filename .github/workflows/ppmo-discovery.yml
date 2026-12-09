@@ -1,0 +1,35 @@
+name: Scheduled PPMO discovery
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Discover official PPMO listing candidates
+        run: node scripts/collect-ppmo-notices.mjs
+        env:
+          PPMO_PAGES: "3"
+      - name: Enrich article details and document links
+        run: node scripts/enrich-ppmo-notices.mjs
+        env:
+          PPMO_DETAIL_LIMIT: "40"
+          PPMO_DELAY_MS: "1000"
+      - name: Preserve discovery output for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ppmo-discovery-${{ github.run_number }}
+          path: |
+            data/discovered/ppmo-notices.json
+            data/discovered/ppmo-enriched.json
+          if-no-files-found: warn
+          retention-days: 14
