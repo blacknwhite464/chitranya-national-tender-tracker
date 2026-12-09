@@ -2,27 +2,34 @@
 
 Public Nepal-wide tender and auction discovery platform.
 
-## Status
-Initial repository bootstrap. Live official source connectors are not yet enabled. Do not treat demo records or unverified notices as open opportunities.
+## Current working foundation
+- Responsive public dashboard with search and filters for verified notices.
+- JSON notice API that deliberately returns only records reviewed and marked official.
+- Initial official source register for Nepal e-GP, PPMO and a government department auction notice page.
+- Source availability checker (does not scrape or claim tender records).
+- JSON import utility with duplicate-resistant IDs; every imported notice remains unverified.
+- Data-integrity and source-coverage operating guidance.
 
-## Planned capabilities
-- Federal, provincial and local procurement notice discovery
-- Tender and auction search, filters and deadline tracking
-- Official source attribution and last-verified timestamps
-- Document extraction with confidence scoring and human review
-- Supplier category matching and alerts
+## Run locally
+npm install
+npm run dev
 
-## Development principles
-- Use official public sources and permitted access methods only.
-- Preserve original notice URLs and publication metadata.
-- Never label a notice as open unless its status and deadline are verified from the issuing authority.
+## Check official source availability
+npm run sources:check
+
+This performs a polite HTTP availability check against the registered public pages. It is not a tender scraper.
+
+## Import researched notices
+npm run notices:import -- data/import-example.json
+
+All imports are unverified by default. Review the original notice, issuing entity, deadline, amendments and documents before changing a record to verification=official in data/notices.json.
+
+## Important coverage status
+The national e-GP portal is the primary procurement source. PPMO is the oversight authority. The listed auction page is only one known publisher. This repository does not yet have permission/API-backed automated e-GP ingestion, full 753-local-government coverage, or a complete national auction register. Do not interpret source registration as complete notice coverage.
+
+## Principles
+- Preserve original source URLs and publication metadata.
+- Do not bypass authentication, CAPTCHA, rate limits or access controls.
 - Keep secrets and service-account credentials out of the public repository.
-
-## Roadmap
-1. Public dashboard and normalized notice schema
-2. Official PPMO e-GP and source registry assessment
-3. Local-government and provincial source directory
-4. Scheduled source adapters, deduplication and health monitoring
-5. PDF extraction, manual verification and confidence scoring
-6. User accounts, saved searches and alerts
-7. Auction sources and production hardening
+- Never display an unverified record as a verified opportunity.
+- Deadlines should be stored with explicit Nepal Standard Time offsets where available.
