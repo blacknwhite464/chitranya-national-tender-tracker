@@ -63,3 +63,12 @@ The PPMO enrichment command now skips article pages already marked fetched in `d
 - `data/discovered/ppmo-review.json` — machine-suggested opportunity records.
 
 The shortlist is only a triage aid. Keyword classification can miss notices or produce false positives. A reviewer must open each original notice and attachments, confirm issuer, procurement type, publication date, deadline, bid security, amendments and whether the opportunity is still open. Never publish based on the machine suggestion alone.
+
+## Enrich and review DMPC auction candidates
+
+After `npm run collect:dmpc`, run `npm run enrich:dmpc`.
+- The worker processes up to 10 DMPC article pages per run by default. Set `DMPC_DETAIL_LIMIT=25` to process a larger batch (maximum 50); set `DMPC_DELAY_MS=1500` for a slower request interval.
+- Results are saved to `data/discovered/dmpc-enriched.json`. Successfully fetched pages are skipped on later runs; failed pages can be retried.
+- The worker extracts article text and linked PDF/Office documents and suggests whether an entry may concern an auction or tender. These are machine suggestions only.
+- Run `npm run review:dmpc` to create `data/discovered/dmpc-review.csv` and `data/discovered/dmpc-review.json` for human triage.
+- DMPC is a single department. Do not treat its archive as a nationwide auction register, and do not publish candidates without checking the issuing authority, asset description, legal basis, deadline, amendments and current status.
