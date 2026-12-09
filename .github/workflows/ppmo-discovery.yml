@@ -1,4 +1,4 @@
-name: Scheduled PPMO discovery
+name: Scheduled government notice discovery
 on:
   schedule:
     - cron: "15 6 * * *"
@@ -29,7 +29,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ppmo-discovery-${{ github.run_number }}
+          name: national-notice-discovery-${{ github.run_number }}
           path: |
             data/discovered/ppmo-notices.json
             data/discovered/ppmo-enriched.json
