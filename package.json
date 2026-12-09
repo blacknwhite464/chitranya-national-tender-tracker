@@ -14,7 +14,8 @@
     "collect:dmpc": "node scripts/collect-dmpc-notices.mjs",
     "review:ppmo": "node scripts/report-ppmo-review.mjs",
     "enrich:dmpc": "node scripts/enrich-dmpc-notices.mjs",
-    "review:dmpc": "node scripts/report-dmpc-review.mjs"
+    "review:dmpc": "node scripts/report-dmpc-review.mjs",
+    "collect:dor-awards": "node scripts/collect-dor-awards.mjs"
   },
   "dependencies": {
     "next": "^15.2.0",
