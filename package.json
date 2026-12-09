@@ -10,7 +10,8 @@
     "sources:check": "node scripts/check-sources.mjs",
     "notices:import": "node scripts/import-notices.mjs",
     "collect:ppmo": "node scripts/collect-ppmo-notices.mjs",
-    "enrich:ppmo": "node scripts/enrich-ppmo-notices.mjs"
+    "enrich:ppmo": "node scripts/enrich-ppmo-notices.mjs",
+    "collect:dmpc": "node scripts/collect-dmpc-notices.mjs"
   },
   "dependencies": {
     "next": "^15.2.0",
