@@ -7,11 +7,23 @@ const pageCount = Math.max(1, Math.min(10, Number(process.env.PPMO_PAGES || 3)))
 const outputPath = "data/discovered/ppmo-notices.json";
 
 function decodeHtml(value) {
-  return value
+  const decoded = value
     .replace(/&amp;/g, "&").replace(/&quot;/g, '"')
     .replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">").replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
+  // Some PPMO pages contain UTF-8 bytes that were decoded as Latin-1 before
+  // being inserted into the HTML. Reverse that common mojibake safely.
+  if (/[à-ÿ][¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿]/.test(decoded) &&
+      [...decoded].every(char => char.codePointAt(0) <= 255)) {
+    try {
+      const repaired = new TextDecoder("utf-8", { fatal: true }).decode(
+        Uint8Array.from([...decoded].map(char => char.codePointAt(0)))
+      );
+      if (repaired && /[\u0900-\u097F]/.test(repaired)) return repaired;
+    } catch {}
+  }
+  return decoded;
 }
 function stripTags(value) {
   return decodeHtml(value.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
