@@ -88,7 +88,7 @@ for (const row of rows.slice(0, limit)) {
       try {
         const url = new URL(href, response.url);
         if (url.protocol === "https:" &&
-          (/\.pdf(?:$|[?#])/i.test(url.href) || /\.(docx?|xlsx?)(?:$|[?#])/i.test(url.href))) {
+          (/\.pdf(?:$|[?#/])/i.test(url.href) || /\.(docx?|xlsx?)(?:$|[?#/])/i.test(url.href))) {
           if (!documents.some(d => d.url === url.href)) documents.push({ label, url: url.href });
         }
       } catch {}
