@@ -25,7 +25,9 @@ jobs:
         env:
           PPMO_DETAIL_LIMIT: "40"
           PPMO_DELAY_MS: "1000"
-      - name: Discover Department of Roads contract award notices\n        run: node scripts/collect-dor-awards.mjs\n      - name: Preserve discovery output for review
+      - name: Discover Department of Roads contract award notices\n        run: node scripts/collect-dor-awards.mjs\n      - name: Discover Department of Roads contract award notices
+        run: node scripts/collect-dor-awards.mjs
+      - name: Preserve discovery output for review
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -33,6 +35,7 @@ jobs:
           path: |
             data/discovered/ppmo-notices.json
             data/discovered/ppmo-enriched.json
-            data/discovered/dmpc-notices.json\n            data/discovered/dor-awards.json
+            data/discovered/dmpc-notices.json
+            data/discovered/dor-awards.json\n            data/discovered/dor-awards.json
           if-no-files-found: warn
           retention-days: 14
