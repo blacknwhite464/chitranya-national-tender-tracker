@@ -12,7 +12,9 @@
     "collect:ppmo": "node scripts/collect-ppmo-notices.mjs",
     "enrich:ppmo": "node scripts/enrich-ppmo-notices.mjs",
     "collect:dmpc": "node scripts/collect-dmpc-notices.mjs",
-    "review:ppmo": "node scripts/report-ppmo-review.mjs"
+    "review:ppmo": "node scripts/report-ppmo-review.mjs",
+    "enrich:dmpc": "node scripts/enrich-dmpc-notices.mjs",
+    "review:dmpc": "node scripts/report-dmpc-review.mjs"
   },
   "dependencies": {
     "next": "^15.2.0",
