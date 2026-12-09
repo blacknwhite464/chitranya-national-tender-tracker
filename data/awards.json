@@ -97,5 +97,53 @@
     "sourceUrl": "https://dor.gov.np/dorfcb/notice/notification-of-contract-award-for-contract-identification-no-srctip-dor-ncs-17",
     "verification": "official",
     "lastCheckedAt": "2026-12-09T14:00:00+05:45"
+  },
+  {
+    "id": "dor-srctip-kdp-icb-06-2026",
+    "tenderTitle": "Construction of Bagmati Bridge and Approach Roads (Design and Build), Kamala-Dhalkebar-Bagmati Section of Mahendra Highway",
+    "contractId": "SRCTIP-DOR-W(D&B)-KDP-ICB-06",
+    "issuer": "Department of Roads, Development Cooperation Implementation Division — SRCTIP",
+    "winner": "M/S SPS Construction India Pvt. Ltd.",
+    "contractAmountNpr": 1866191800,
+    "contractDate": "2026-05-14",
+    "publishedAt": "2026-05-14",
+    "province": "Bagmati",
+    "category": "Works — bridge construction and approach roads",
+    "status": "Final contract award",
+    "sourceUrl": "https://www.dor.gov.np/dorfcb/notice/force/contract-award-notice-for-contract-identification-no-srctip-dor-w-d-b-kdp-icb-06",
+    "verification": "official",
+    "lastCheckedAt": "2026-12-09T14:00:00+05:45"
+  },
+  {
+    "id": "dor-srctip-tesp-cs-qcbs-30-2023",
+    "tenderTitle": "Consulting Service for Training and Employment Service Provider (TESP) under SRCTIP",
+    "contractId": "SRCTIP-DOR-TESP-CS-QCBS-30",
+    "issuer": "Department of Roads, Development Cooperation Implementation Division — SRCTIP",
+    "winner": "M/S Rural Infrastructure and Management Consultant Pvt. Ltd. – Training and Consultancy Center for Employment and Enterprising Pvt. Ltd. (TRACE) JV",
+    "contractAmountNpr": 9586660,
+    "contractDate": "2023-09-21",
+    "publishedAt": "2023-09-21",
+    "province": "Bagmati",
+    "category": "Consulting services",
+    "status": "Final contract award",
+    "sourceUrl": "https://dor.gov.np/dorfcb/notice/force/contract-award-notice-for-consulting-service-for-training-and-employment-service-provider-tesp-under-srctip-contract-identification-no-srctip-dor-tesp-cs-qcbs-30",
+    "verification": "official",
+    "lastCheckedAt": "2026-12-09T14:00:00+05:45"
+  },
+  {
+    "id": "dor-srctip-taps-cs-ind-36-2023",
+    "tenderTitle": "Individual Consulting Service of Technical Advisor and Procurement Specialist (TAPS)",
+    "contractId": "SRCTIP-DOR-CS-IND-36",
+    "issuer": "Department of Roads, Development Cooperation Implementation Division — SRCTIP",
+    "winner": "Mr. Deepak Kumar Bhattarai",
+    "contractAmountNpr": 3459828,
+    "contractDate": "2023-09-03",
+    "publishedAt": "2023-09-03",
+    "province": "Bagmati",
+    "category": "Individual consulting services",
+    "status": "Final contract award",
+    "sourceUrl": "https://dor.gov.np/index.php/dorfcb/notice/contract-award-notice-strategic-road-connectivity-and-trade-improvement-project-srctip-individual-consulting-service-of-technical-advisor-procurement-specialist-taps-contract-identification-no-srctip-dor-cs-ind-36",
+    "verification": "official",
+    "lastCheckedAt": "2026-12-09T14:00:00+05:45"
   }
 ]
