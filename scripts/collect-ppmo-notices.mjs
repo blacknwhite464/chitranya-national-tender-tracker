@@ -10,11 +10,11 @@ function decodeHtml(value) {
   return value
     .replace(/&amp;/g, "&").replace(/&quot;/g, '"')
     .replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">").replace(/&#(\\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&gt;/g, ">").replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 function stripTags(value) {
-  return decodeHtml(value.replace(/<[^>]*>/g, " ").replace(/\\s+/g, " ").trim());
+  return decodeHtml(value.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
 }
 async function getPage(url) {
   const response = await fetch(url, {
@@ -48,7 +48,7 @@ for (let page = 1; page <= pageCount; page++) {
     usedHomepageFallback = true;
   }
 
-  const links = pageData.html.matchAll(/<a\\b[^>]*href=["']([^"']*\\/content\\/[^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi);
+  const links = pageData.html.matchAll(/<a\b[^>]*href=["']([^"']*\/content\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi);
   let pageCountFound = 0;
   for (const match of links) {
     const href = decodeHtml(match[1]);
@@ -82,7 +82,7 @@ try { previous = JSON.parse(await readFile(outputPath, "utf8")); } catch {}
 const merged = new Map(previous.map(row => [row.sourceUrl, row]));
 for (const row of found.values()) merged.set(row.sourceUrl, { ...merged.get(row.sourceUrl), ...row });
 const rows = [...merged.values()].sort((a, b) => (b.discoveredAt || "").localeCompare(a.discoveredAt || ""));
-await writeFile(outputPath, JSON.stringify(rows, null, 2) + "\\n");
+await writeFile(outputPath, JSON.stringify(rows, null, 2) + "\n");
 console.log(JSON.stringify({
   discoveredThisRun: found.size,
   totalCandidates: rows.length,
