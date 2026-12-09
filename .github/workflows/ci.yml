@@ -19,6 +19,7 @@ jobs:
           node --check scripts/collect-ppmo-notices.mjs
           node --check scripts/enrich-ppmo-notices.mjs
           node --check scripts/collect-dmpc-notices.mjs
+          node --check scripts/report-ppmo-review.mjs
           node --check scripts/check-sources.mjs
           node --check scripts/import-notices.mjs
       - run: npm run build
