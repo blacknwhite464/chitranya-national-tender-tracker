@@ -55,3 +55,11 @@ GitHub Actions workflow `.github/workflows/ppmo-discovery.yml` is configured to 
 ## Discover DMPC auctions and notices
 
 Run `npm run collect:dmpc` to inspect the official Department for Management of Proceeds of Crime archive at https://dmpc.moha.gov.np/en/archive. Results are saved to `data/discovered/dmpc-notices.json`, deduplicated by official article URL, and kept unverified. The daily GitHub Actions discovery workflow also runs this collector. DMPC is one issuer only; it is not a complete nationwide auction source.
+
+## Resumable enrichment and human review shortlist
+
+The PPMO enrichment command now skips article pages already marked fetched in `data/discovered/ppmo-enriched.json`. Run `npm run enrich:ppmo` repeatedly to process the next pending batch; failed pages remain eligible for retry. It does not refetch successful pages on every run. After the batches are complete, run `npm run review:ppmo` to create:
+- `data/discovered/ppmo-review.csv` — spreadsheet-ready shortlist with blank reviewer decision/notes columns.
+- `data/discovered/ppmo-review.json` — machine-suggested opportunity records.
+
+The shortlist is only a triage aid. Keyword classification can miss notices or produce false positives. A reviewer must open each original notice and attachments, confirm issuer, procurement type, publication date, deadline, bid security, amendments and whether the opportunity is still open. Never publish based on the machine suggestion alone.
