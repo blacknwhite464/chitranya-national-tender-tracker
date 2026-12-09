@@ -50,7 +50,7 @@ After running `npm run collect:ppmo`, run `npm run enrich:ppmo`.
 
 ## Automated daily discovery
 
-GitHub Actions workflow `.github/workflows/ppmo-discovery.yml` is configured to run daily at 06:15 UTC (11:45 Nepal time) and can also be started manually from the repository's Actions tab. It discovers candidates, enriches up to 40 article pages and stores the JSON outputs as a 14-day workflow artifact. It does not commit scraped data, alter the public API or mark notices official. Download the artifact from the completed workflow run for review.
+GitHub Actions workflow `.github/workflows/ppmo-discovery.yml` is configured to run daily at 06:15 UTC (12:00 noon Nepal time) and can also be started manually from the repository's Actions tab. It discovers candidates, enriches up to 40 article pages and stores the JSON outputs as a 14-day workflow artifact. It does not commit scraped data, alter the public API or mark notices official. Download the artifact from the completed workflow run for review.
 
 ## Discover DMPC auctions and notices
 
