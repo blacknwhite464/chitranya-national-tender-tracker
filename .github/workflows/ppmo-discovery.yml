@@ -18,6 +18,8 @@ jobs:
         run: node scripts/collect-ppmo-notices.mjs
         env:
           PPMO_PAGES: "3"
+      - name: Discover DMPC auction and notice candidates
+        run: node scripts/collect-dmpc-notices.mjs
       - name: Enrich article details and document links
         run: node scripts/enrich-ppmo-notices.mjs
         env:
@@ -31,5 +33,6 @@ jobs:
           path: |
             data/discovered/ppmo-notices.json
             data/discovered/ppmo-enriched.json
+            data/discovered/dmpc-notices.json
           if-no-files-found: warn
           retention-days: 14
