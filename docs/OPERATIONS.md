@@ -47,3 +47,7 @@ After running `npm run collect:ppmo`, run `npm run enrich:ppmo`.
 - It attempts to repair common UTF-8/Latin-1 mojibake in Nepali titles, extracts article text and linked PDF/Office documents, and suggests notice type and CHITRANYA-relevant categories.
 - These are machine suggestions only. The output remains unverified and is never published to the public notice API. Confirm every notice and document manually before importing or publishing.
 - Requests are sequential and rate-limited. If PPMO returns errors or blocks access, stop and retry later; do not evade access controls.
+
+## Automated daily discovery
+
+GitHub Actions workflow `.github/workflows/ppmo-discovery.yml` is configured to run daily at 06:15 UTC (11:45 Nepal time) and can also be started manually from the repository's Actions tab. It discovers candidates, enriches up to 40 article pages and stores the JSON outputs as a 14-day workflow artifact. It does not commit scraped data, alter the public API or mark notices official. Download the artifact from the completed workflow run for review.
