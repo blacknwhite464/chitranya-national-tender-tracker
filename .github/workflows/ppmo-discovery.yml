@@ -1,16 +1,19 @@
 name: Scheduled government notice discovery
 on:
   schedule:
+    # Daily at 06:15 UTC (12:00 Nepal time)
     - cron: "15 6 * * *"
   workflow_dispatch:
 jobs:
   discover:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-    timeout-minutes: 20
+      contents: write
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -20,11 +23,16 @@ jobs:
           PPMO_PAGES: "3"
       - name: Discover DMPC auction and notice candidates
         run: node scripts/collect-dmpc-notices.mjs
-      - name: Enrich article details and document links
+      - name: Enrich PPMO article details and document links
         run: node scripts/enrich-ppmo-notices.mjs
         env:
           PPMO_DETAIL_LIMIT: "40"
           PPMO_DELAY_MS: "1000"
+      - name: Enrich DMPC article details and document links
+        run: node scripts/enrich-dmpc-notices.mjs
+        env:
+          DMPC_DETAIL_LIMIT: "10"
+          DMPC_DELAY_MS: "1200"
       - name: Discover Department of Roads contract award notices
         run: node scripts/collect-dor-awards.mjs
       - name: Preserve discovery output for review
@@ -36,6 +44,16 @@ jobs:
             data/discovered/ppmo-notices.json
             data/discovered/ppmo-enriched.json
             data/discovered/dmpc-notices.json
+            data/discovered/dmpc-enriched.json
             data/discovered/dor-awards.json
           if-no-files-found: warn
           retention-days: 14
+      - name: Publish discovery updates to website data
+        if: success()
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh automatically discovered government notices"
+          file_pattern: data/discovered/*.json
+          commit_user_name: github-actions[bot]
+          commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
