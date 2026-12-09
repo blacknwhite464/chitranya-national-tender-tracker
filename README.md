@@ -33,3 +33,7 @@ The national e-GP portal is the primary procurement source. PPMO is the oversigh
 - Keep secrets and service-account credentials out of the public repository.
 - Never display an unverified record as a verified opportunity.
 - Deadlines should be stored with explicit Nepal Standard Time offsets where available.
+
+## Deploy the public website
+
+See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for the Vercel deployment steps. This project needs a Next.js server runtime; GitHub Pages static hosting is not supported by its API routes.
