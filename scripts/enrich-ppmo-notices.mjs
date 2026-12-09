@@ -57,8 +57,15 @@ const candidates = JSON.parse(await readFile(inputPath, "utf8"));
 let previous = [];
 try { previous = JSON.parse(await readFile(outputPath, "utf8")); } catch {}
 const previousByUrl = new Map(previous.map(row => [row.sourceUrl, row]));
-const pending = candidates.map(row => ({ ...row, ...(previousByUrl.get(row.sourceUrl) || {}) }))
-  .filter(row => row.detailStatus !== "fetched" && row.detailStatus !== "reviewed");
+const combinedRows = candidates.map(row => {
+  const combined = { ...row, ...(previousByUrl.get(row.sourceUrl) || {}) };
+  if (combined.detailStatus === "fetched") {
+    Object.assign(combined, classify((combined.title || "") + "\\n" + (combined.bodyText || "")));
+    previousByUrl.set(combined.sourceUrl, combined);
+  }
+  return combined;
+});
+const pending = combinedRows.filter(row => row.detailStatus !== "fetched" && row.detailStatus !== "reviewed");
 const batch = pending.slice(0, limit);
 let fetched = 0;
 for (let index = 0; index < batch.length; index++) {
@@ -106,7 +113,7 @@ for (let index = 0; index < batch.length; index++) {
   console.log((index + 1) + "/" + batch.length + " " + result.detailStatus + " " + result.title.slice(0, 90));
   if (index < batch.length - 1) await sleep(delayMs);
 }
-const merged = candidates.map(row => previousByUrl.get(row.sourceUrl) || row);
+const merged = combinedRows.map(row => previousByUrl.get(row.sourceUrl) || row);
 await mkdir("data/discovered", { recursive: true });
 await writeFile(outputPath, JSON.stringify(merged, null, 2) + "\n");
 const fetchedTotal = merged.filter(row => row.detailStatus === "fetched").length;
