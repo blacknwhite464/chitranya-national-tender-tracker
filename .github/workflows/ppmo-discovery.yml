@@ -1,5 +1,8 @@
 name: Scheduled government notice discovery
 on:
+  push:
+    paths:
+      - ".github/workflows/ppmo-discovery.yml"
   schedule:
     # Daily at 06:15 UTC (12:00 Nepal time)
     - cron: "15 6 * * *"
