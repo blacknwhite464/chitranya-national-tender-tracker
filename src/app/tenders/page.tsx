@@ -1,0 +1,1 @@
+import SitePage from "@/components/SitePage"; export default function Tenders(){return <SitePage mode="tenders"/>;}
