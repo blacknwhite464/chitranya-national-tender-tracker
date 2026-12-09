@@ -38,3 +38,12 @@ A national source directory is not the same as complete national coverage. Local
 - Add source-specific adapters only after public access method and terms are confirmed.
 - Use a persistent database and authenticated reviewer workflow before enabling public publishing.
 - Add scheduled jobs and alert delivery only after data quality and source coverage tests pass.
+
+## Enrich discovered PPMO candidates
+
+After running `npm run collect:ppmo`, run `npm run enrich:ppmo`.
+- The enrichment worker visits up to 30 article pages by default, sequentially, with a delay between requests. Set `PPMO_DETAIL_LIMIT=60` to process up to 60 per run; set `PPMO_DELAY_MS=1200` for a slower crawl.
+- Output is written to `data/discovered/ppmo-enriched.json`; the original discovery file is not modified.
+- It attempts to repair common UTF-8/Latin-1 mojibake in Nepali titles, extracts article text and linked PDF/Office documents, and suggests notice type and CHITRANYA-relevant categories.
+- These are machine suggestions only. The output remains unverified and is never published to the public notice API. Confirm every notice and document manually before importing or publishing.
+- Requests are sequential and rate-limited. If PPMO returns errors or blocks access, stop and retry later; do not evade access controls.
