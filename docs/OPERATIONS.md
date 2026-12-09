@@ -51,3 +51,7 @@ After running `npm run collect:ppmo`, run `npm run enrich:ppmo`.
 ## Automated daily discovery
 
 GitHub Actions workflow `.github/workflows/ppmo-discovery.yml` is configured to run daily at 06:15 UTC (11:45 Nepal time) and can also be started manually from the repository's Actions tab. It discovers candidates, enriches up to 40 article pages and stores the JSON outputs as a 14-day workflow artifact. It does not commit scraped data, alter the public API or mark notices official. Download the artifact from the completed workflow run for review.
+
+## Discover DMPC auctions and notices
+
+Run `npm run collect:dmpc` to inspect the official Department for Management of Proceeds of Crime archive at https://dmpc.moha.gov.np/en/archive. Results are saved to `data/discovered/dmpc-notices.json`, deduplicated by official article URL, and kept unverified. The daily GitHub Actions discovery workflow also runs this collector. DMPC is one issuer only; it is not a complete nationwide auction source.
