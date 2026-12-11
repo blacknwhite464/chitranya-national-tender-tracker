@@ -118,36 +118,6 @@
     "detailPageUrl": "https://dmpc.moha.gov.np/en/post/pcmis-login-2"
   },
   {
-    "id": "2952e122be4cf8db32cc",
-    "title": "Notice of Approval of Proposal for Auction of Two-Wheeled Vehicles",
-    "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
-    "kind": "other",
-    "suggestedKind": "auction",
-    "sourceId": "dmpc-auctions",
-    "sourceUrl": "https://dmpc.moha.gov.np/en/post/notice-of-approval-of-proposal-for-auction-of-two-wheeled-vehicles",
-    "summary": "Discovered from the official DMPC archive. Check the article and attached notice for current status, deadlines and amendments.",
-    "verification": "unverified",
-    "classification": "machine-suggested; human review required",
-    "discoveredAt": "2026-12-09T08:36:21.250Z",
-    "listingPage": "https://dmpc.moha.gov.np/en/archive",
-    "suggestedCategories": [],
-    "likelyOpportunity": true,
-    "bodyText": "Notice\n\n Notice of Approval o...\n\n Notice of Approval of Proposal for Auction of Two-Wheeled Vehicles\n\n 6 months ago\n\n 2083-02-12\n\n Images :\n\n Name of File / Title\n File Size\n Action\n\n notice_सूचना.PDF\n\n 3.18 MB\n\n View\n\n Download\n\n notice_सूचना.PDF\n\n Notice\n\n 20\n\n Kartik\n\n Invitation for Bids\n\n 1 months ago\n\n 20\n\n Kartik\n\n Notice regarding revision of deposit amount\n\n 1 months ago\n\n 10\n\n Kartik\n\n Notice regarding Date Amendment\n\n 1 months ago\n\n 26\n\n Ashoj\n\n मिति संशोधन सम्बन्धी सूचना\n\n 1 months ago\n\n 20\n\n Ashoj\n\n Notice for Auction Sale of Computers and Other Electronic Goods through Negotiation\n\n 2 months ago\n\n 22\n\n Bhadra\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 05\n\n Bhadra\n\n Vehicle Auction Notice\n\n 3 months ago\n\n View All",
-    "documentLinks": [
-      {
-        "label": "View",
-        "url": "https://dmpc.moha.gov.np/upload/c0a46ed0d76684ce1d3affc3e56bf1db/files/notice_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE.PDF"
-      },
-      {
-        "label": "notice_सूचना.PDF",
-        "url": "https://dmpc.moha.gov.np/pdf-viewer?file=%2Fupload%2Fc0a46ed0d76684ce1d3affc3e56bf1db%2Ffiles%2Fnotice_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE.PDF"
-      }
-    ],
-    "detailStatus": "fetched",
-    "detailFetchedAt": "2026-12-09T08:38:14.019Z",
-    "detailPageUrl": "https://dmpc.moha.gov.np/en/post/notice-of-approval-of-proposal-for-auction-of-two-wheeled-vehicles"
-  },
-  {
     "id": "fdd845416485c30b5bad",
     "title": "Invitation for Bids",
     "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
@@ -265,5 +235,56 @@
     "detailStatus": "fetched",
     "detailFetchedAt": "2026-12-09T08:38:04.643Z",
     "detailPageUrl": "https://dmpc.moha.gov.np/en/post/notice-for-auction-sale-of-computers-and-other-electronic-goods-through"
+  },
+  {
+    "id": "f3940b13fed6eff9e9e1",
+    "title": "Letter of Intent to Award the Contract",
+    "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
+    "kind": "other",
+    "suggestedKind": "auction",
+    "sourceId": "dmpc-auctions",
+    "sourceUrl": "https://dmpc.moha.gov.np/en/post/letter-of-intent-to-award-the-contract",
+    "summary": "Discovered from the official DMPC archive. Check the article and attached notice for current status, deadlines and amendments.",
+    "verification": "unverified",
+    "classification": "machine-suggested; human review required",
+    "discoveredAt": "2026-12-11T23:20:14.182Z",
+    "listingPage": "https://dmpc.moha.gov.np/en/archive",
+    "suggestedCategories": [],
+    "likelyOpportunity": true,
+    "bodyText": "Notice\n\n Letter of Intent to...\n\n Letter of Intent to Award the Contract\n\n 17 hours ago\n\n 2083-08-25\n\n Images :\n\n Notice\n\n 25\n\n Mangsir\n\n Letter of Intent to Award the Contract\n\n 17 hours ago\n\n 20\n\n Kartik\n\n Invitation for Bids\n\n 1 months ago\n\n 20\n\n Kartik\n\n Notice regarding revision of deposit amount\n\n 1 months ago\n\n 10\n\n Kartik\n\n Notice regarding Date Amendment\n\n 1 months ago\n\n 26\n\n Ashoj\n\n मिति संशोधन सम्बन्धी सूचना\n\n 2 months ago\n\n 20\n\n Ashoj\n\n Notice for Auction Sale of Computers and Other Electronic Goods through Negotiation\n\n 2 months ago\n\n 22\n\n Bhadra\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n View All",
+    "documentLinks": [],
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-11T23:21:39.194Z",
+    "detailPageUrl": "https://dmpc.moha.gov.np/en/post/letter-of-intent-to-award-the-contract"
+  },
+  {
+    "id": "2952e122be4cf8db32cc",
+    "title": "Notice of Approval of Proposal for Auction of Two-Wheeled Vehicles",
+    "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
+    "kind": "other",
+    "suggestedKind": "auction",
+    "sourceId": "dmpc-auctions",
+    "sourceUrl": "https://dmpc.moha.gov.np/en/post/notice-of-approval-of-proposal-for-auction-of-two-wheeled-vehicles",
+    "summary": "Discovered from the official DMPC archive. Check the article and attached notice for current status, deadlines and amendments.",
+    "verification": "unverified",
+    "classification": "machine-suggested; human review required",
+    "discoveredAt": "2026-12-09T08:36:21.250Z",
+    "listingPage": "https://dmpc.moha.gov.np/en/archive",
+    "suggestedCategories": [],
+    "likelyOpportunity": true,
+    "bodyText": "Notice\n\n Notice of Approval o...\n\n Notice of Approval of Proposal for Auction of Two-Wheeled Vehicles\n\n 6 months ago\n\n 2083-02-12\n\n Images :\n\n Name of File / Title\n File Size\n Action\n\n notice_सूचना.PDF\n\n 3.18 MB\n\n View\n\n Download\n\n notice_सूचना.PDF\n\n Notice\n\n 20\n\n Kartik\n\n Invitation for Bids\n\n 1 months ago\n\n 20\n\n Kartik\n\n Notice regarding revision of deposit amount\n\n 1 months ago\n\n 10\n\n Kartik\n\n Notice regarding Date Amendment\n\n 1 months ago\n\n 26\n\n Ashoj\n\n मिति संशोधन सम्बन्धी सूचना\n\n 1 months ago\n\n 20\n\n Ashoj\n\n Notice for Auction Sale of Computers and Other Electronic Goods through Negotiation\n\n 2 months ago\n\n 22\n\n Bhadra\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 05\n\n Bhadra\n\n Vehicle Auction Notice\n\n 3 months ago\n\n View All",
+    "documentLinks": [
+      {
+        "label": "View",
+        "url": "https://dmpc.moha.gov.np/upload/c0a46ed0d76684ce1d3affc3e56bf1db/files/notice_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE.PDF"
+      },
+      {
+        "label": "notice_सूचना.PDF",
+        "url": "https://dmpc.moha.gov.np/pdf-viewer?file=%2Fupload%2Fc0a46ed0d76684ce1d3affc3e56bf1db%2Ffiles%2Fnotice_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE.PDF"
+      }
+    ],
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-09T08:38:14.019Z",
+    "detailPageUrl": "https://dmpc.moha.gov.np/en/post/notice-of-approval-of-proposal-for-auction-of-two-wheeled-vehicles"
   }
 ]
