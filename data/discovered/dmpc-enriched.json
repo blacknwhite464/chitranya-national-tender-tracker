@@ -1,64 +1,5 @@
 [
   {
-    "id": "59d8540b512643d3d2d6",
-    "title": "Notice Regarding the Postponement of the Auction Sale",
-    "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
-    "kind": "other",
-    "suggestedKind": "auction",
-    "sourceId": "dmpc-auctions",
-    "sourceUrl": "https://dmpc.moha.gov.np/en/post/notice-regarding-the-postponement-of-the-auction-sale",
-    "summary": "Discovered from the official DMPC archive. Check the article and attached notice for current status, deadlines and amendments.",
-    "verification": "unverified",
-    "classification": "machine-suggested; human review required",
-    "discoveredAt": "2026-12-09T08:36:21.250Z",
-    "listingPage": "https://dmpc.moha.gov.np/en/archive",
-    "suggestedCategories": [],
-    "likelyOpportunity": true,
-    "bodyText": "Notice\n\n Notice Regarding the...\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 2083-05-22\n\n Images :\n\n Notice\n\n 20\n\n Kartik\n\n Invitation for Bids\n\n 1 months ago\n\n 20\n\n Kartik\n\n Notice regarding revision of deposit amount\n\n 1 months ago\n\n 10\n\n Kartik\n\n Notice regarding Date Amendment\n\n 1 months ago\n\n 26\n\n Ashoj\n\n मिति संशोधन सम्बन्धी सूचना\n\n 1 months ago\n\n 20\n\n Ashoj\n\n Notice for Auction Sale of Computers and Other Electronic Goods through Negotiation\n\n 2 months ago\n\n 22\n\n Bhadra\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 05\n\n Bhadra\n\n Vehicle Auction Notice\n\n 3 months ago\n\n View All",
-    "documentLinks": [],
-    "detailStatus": "fetched",
-    "detailFetchedAt": "2026-12-09T08:38:06.532Z",
-    "detailPageUrl": "https://dmpc.moha.gov.np/en/post/notice-regarding-the-postponement-of-the-auction-sale"
-  },
-  {
-    "id": "bd8bf588701c970f1d65",
-    "title": "Vehicle Auction Notice",
-    "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
-    "kind": "other",
-    "suggestedKind": "auction",
-    "sourceId": "dmpc-auctions",
-    "sourceUrl": "https://dmpc.moha.gov.np/en/post/vehicle-auction-notice-3",
-    "summary": "Discovered from the official DMPC archive. Check the article and attached notice for current status, deadlines and amendments.",
-    "verification": "unverified",
-    "classification": "machine-suggested; human review required",
-    "discoveredAt": "2026-12-09T08:36:21.250Z",
-    "listingPage": "https://dmpc.moha.gov.np/en/archive",
-    "suggestedCategories": [],
-    "likelyOpportunity": true,
-    "bodyText": "Notice\n\n Vehicle Auction Noti...\n\n Vehicle Auction Notice\n\n 3 months ago\n\n 2083-05-05\n\n Images :\n\n Name of File / Title\n File Size\n Action\n\n Auction_Vehicle_Notice_Website.pdf\n\n 542.62 KB\n\n View\n\n Download\n\n Auction_Vehicle_Scrap_Notice_Website.pdf\n\n 546.61 KB\n\n View\n\n Download\n\n Auction_Vehicle_Notice_Website.pdf\n\n Auction_Vehicle_Scrap_Notice_Website.pdf\n\n Notice\n\n 20\n\n Kartik\n\n Invitation for Bids\n\n 1 months ago\n\n 20\n\n Kartik\n\n Notice regarding revision of deposit amount\n\n 1 months ago\n\n 10\n\n Kartik\n\n Notice regarding Date Amendment\n\n 1 months ago\n\n 26\n\n Ashoj\n\n मिति संशोधन सम्बन्धी सूचना\n\n 1 months ago\n\n 20\n\n Ashoj\n\n Notice for Auction Sale of Computers and Other Electronic Goods through Negotiation\n\n 2 months ago\n\n 22\n\n Bhadra\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 05\n\n Bhadra\n\n Vehicle Auction Notice\n\n 3 months ago\n\n View All",
-    "documentLinks": [
-      {
-        "label": "View",
-        "url": "https://dmpc.moha.gov.np/upload/c0a46ed0d76684ce1d3affc3e56bf1db/files/Auction_Vehicle_Notice_Website.pdf"
-      },
-      {
-        "label": "View",
-        "url": "https://dmpc.moha.gov.np/upload/c0a46ed0d76684ce1d3affc3e56bf1db/files/Auction_Vehicle_Scrap_Notice_Website.pdf"
-      },
-      {
-        "label": "Auction_Vehicle_Notice_Website.pdf",
-        "url": "https://dmpc.moha.gov.np/pdf-viewer?file=%2Fupload%2Fc0a46ed0d76684ce1d3affc3e56bf1db%2Ffiles%2FAuction_Vehicle_Notice_Website.pdf"
-      },
-      {
-        "label": "Auction_Vehicle_Scrap_Notice_Website.pdf",
-        "url": "https://dmpc.moha.gov.np/pdf-viewer?file=%2Fupload%2Fc0a46ed0d76684ce1d3affc3e56bf1db%2Ffiles%2FAuction_Vehicle_Scrap_Notice_Website.pdf"
-      }
-    ],
-    "detailStatus": "fetched",
-    "detailFetchedAt": "2026-12-09T08:38:08.424Z",
-    "detailPageUrl": "https://dmpc.moha.gov.np/en/post/vehicle-auction-notice-3"
-  },
-  {
     "id": "b6d6e77e372661fd53ef",
     "title": "Vehicle Auction Notice",
     "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
@@ -116,6 +57,65 @@
     "detailStatus": "fetched",
     "detailFetchedAt": "2026-12-09T08:38:12.120Z",
     "detailPageUrl": "https://dmpc.moha.gov.np/en/post/pcmis-login-2"
+  },
+  {
+    "id": "59d8540b512643d3d2d6",
+    "title": "Notice Regarding the Postponement of the Auction Sale",
+    "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
+    "kind": "other",
+    "suggestedKind": "auction",
+    "sourceId": "dmpc-auctions",
+    "sourceUrl": "https://dmpc.moha.gov.np/en/post/notice-regarding-the-postponement-of-the-auction-sale",
+    "summary": "Discovered from the official DMPC archive. Check the article and attached notice for current status, deadlines and amendments.",
+    "verification": "unverified",
+    "classification": "machine-suggested; human review required",
+    "discoveredAt": "2026-12-09T08:36:21.250Z",
+    "listingPage": "https://dmpc.moha.gov.np/en/archive",
+    "suggestedCategories": [],
+    "likelyOpportunity": true,
+    "bodyText": "Notice\n\n Notice Regarding the...\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 2083-05-22\n\n Images :\n\n Notice\n\n 20\n\n Kartik\n\n Invitation for Bids\n\n 1 months ago\n\n 20\n\n Kartik\n\n Notice regarding revision of deposit amount\n\n 1 months ago\n\n 10\n\n Kartik\n\n Notice regarding Date Amendment\n\n 1 months ago\n\n 26\n\n Ashoj\n\n मिति संशोधन सम्बन्धी सूचना\n\n 1 months ago\n\n 20\n\n Ashoj\n\n Notice for Auction Sale of Computers and Other Electronic Goods through Negotiation\n\n 2 months ago\n\n 22\n\n Bhadra\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 05\n\n Bhadra\n\n Vehicle Auction Notice\n\n 3 months ago\n\n View All",
+    "documentLinks": [],
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-09T08:38:06.532Z",
+    "detailPageUrl": "https://dmpc.moha.gov.np/en/post/notice-regarding-the-postponement-of-the-auction-sale"
+  },
+  {
+    "id": "bd8bf588701c970f1d65",
+    "title": "Vehicle Auction Notice",
+    "issuer": "Department for Management of Proceeds of Crime, Ministry of Home Affairs, Government of Nepal",
+    "kind": "other",
+    "suggestedKind": "auction",
+    "sourceId": "dmpc-auctions",
+    "sourceUrl": "https://dmpc.moha.gov.np/en/post/vehicle-auction-notice-3",
+    "summary": "Discovered from the official DMPC archive. Check the article and attached notice for current status, deadlines and amendments.",
+    "verification": "unverified",
+    "classification": "machine-suggested; human review required",
+    "discoveredAt": "2026-12-09T08:36:21.250Z",
+    "listingPage": "https://dmpc.moha.gov.np/en/archive",
+    "suggestedCategories": [],
+    "likelyOpportunity": true,
+    "bodyText": "Notice\n\n Vehicle Auction Noti...\n\n Vehicle Auction Notice\n\n 3 months ago\n\n 2083-05-05\n\n Images :\n\n Name of File / Title\n File Size\n Action\n\n Auction_Vehicle_Notice_Website.pdf\n\n 542.62 KB\n\n View\n\n Download\n\n Auction_Vehicle_Scrap_Notice_Website.pdf\n\n 546.61 KB\n\n View\n\n Download\n\n Auction_Vehicle_Notice_Website.pdf\n\n Auction_Vehicle_Scrap_Notice_Website.pdf\n\n Notice\n\n 20\n\n Kartik\n\n Invitation for Bids\n\n 1 months ago\n\n 20\n\n Kartik\n\n Notice regarding revision of deposit amount\n\n 1 months ago\n\n 10\n\n Kartik\n\n Notice regarding Date Amendment\n\n 1 months ago\n\n 26\n\n Ashoj\n\n मिति संशोधन सम्बन्धी सूचना\n\n 1 months ago\n\n 20\n\n Ashoj\n\n Notice for Auction Sale of Computers and Other Electronic Goods through Negotiation\n\n 2 months ago\n\n 22\n\n Bhadra\n\n Notice Regarding the Postponement of the Auction Sale\n\n 3 months ago\n\n 05\n\n Bhadra\n\n Vehicle Auction Notice\n\n 3 months ago\n\n View All",
+    "documentLinks": [
+      {
+        "label": "View",
+        "url": "https://dmpc.moha.gov.np/upload/c0a46ed0d76684ce1d3affc3e56bf1db/files/Auction_Vehicle_Notice_Website.pdf"
+      },
+      {
+        "label": "View",
+        "url": "https://dmpc.moha.gov.np/upload/c0a46ed0d76684ce1d3affc3e56bf1db/files/Auction_Vehicle_Scrap_Notice_Website.pdf"
+      },
+      {
+        "label": "Auction_Vehicle_Notice_Website.pdf",
+        "url": "https://dmpc.moha.gov.np/pdf-viewer?file=%2Fupload%2Fc0a46ed0d76684ce1d3affc3e56bf1db%2Ffiles%2FAuction_Vehicle_Notice_Website.pdf"
+      },
+      {
+        "label": "Auction_Vehicle_Scrap_Notice_Website.pdf",
+        "url": "https://dmpc.moha.gov.np/pdf-viewer?file=%2Fupload%2Fc0a46ed0d76684ce1d3affc3e56bf1db%2Ffiles%2FAuction_Vehicle_Scrap_Notice_Website.pdf"
+      }
+    ],
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-09T08:38:08.424Z",
+    "detailPageUrl": "https://dmpc.moha.gov.np/en/post/vehicle-auction-notice-3"
   },
   {
     "id": "570fe8832d4ac5eb01ca",
