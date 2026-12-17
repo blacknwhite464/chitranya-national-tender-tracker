@@ -1614,6 +1614,117 @@
     "documentLinks": []
   },
   {
+    "id": "deb79ea9db2c72b67cc4",
+    "title": "विज्ञप्ति (मिति २०८३।०९।०१ गते)",
+    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
+    "kind": "other",
+    "sourceId": "ppmo-bid-notices",
+    "sourceUrl": "https://ppmo.gov.np/content/13918/release--dated-2083-09-01-/",
+    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
+    "verification": "unverified",
+    "discoveredAt": "2026-12-16T17:05:56.759Z",
+    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
+    "suggestedKind": "other",
+    "suggestedCategories": [],
+    "likelyOpportunity": false,
+    "classification": "machine-suggested; human review required",
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-16T17:06:00.619Z",
+    "detailPageUrl": "https://ppmo.gov.np/content/13918/release--dated-2083-09-01-/",
+    "bodyText": "विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n १ पुष, २०८३\n\n A\n\n A\n\n सम्बन्धित सूचना\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
+    "documentLinks": []
+  },
+  {
+    "id": "bcd8ea6c4461f4057ae4",
+    "title": "SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)",
+    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
+    "kind": "other",
+    "sourceId": "ppmo-bid-notices",
+    "sourceUrl": "https://ppmo.gov.np/content/13917/single-stage-single-envelope-with-qualification/",
+    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
+    "verification": "unverified",
+    "discoveredAt": "2026-12-16T17:05:56.759Z",
+    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
+    "suggestedKind": "other",
+    "suggestedCategories": [],
+    "likelyOpportunity": false,
+    "classification": "machine-suggested; human review required",
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-16T17:06:02.272Z",
+    "detailPageUrl": "https://ppmo.gov.np/content/13917/single-stage-single-envelope-with-qualification/",
+    "bodyText": "SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n १ पुष, २०८३\n\n A\n\n A\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\r\n\r\n\n\r\n\r\n Works NCB 1s1e with Qualification Changes\n\n सम्बन्धित सूचना\n\n विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
+    "documentLinks": [
+      {
+        "label": "SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)",
+        "url": "https://giwmscdnone.gov.np/media/files/sbd%20ncb%201s1e%20with%20qualification%20(Revised%20December%202026)_mgsdyzs.docx"
+      },
+      {
+        "label": "Works NCB 1s1e with Qualification Changes",
+        "url": "https://giwmscdnone.gov.np/media/files/Works%20NCB%201s1e%20with%20Qualification%20Changes_iqzm7yc.docx"
+      }
+    ]
+  },
+  {
+    "id": "a8868f63d4d41ec7b127",
+    "title": "SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)",
+    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
+    "kind": "other",
+    "sourceId": "ppmo-bid-notices",
+    "sourceUrl": "https://ppmo.gov.np/content/13916/single-stage-two-envelope-dec/",
+    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
+    "verification": "unverified",
+    "discoveredAt": "2026-12-16T17:05:56.759Z",
+    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
+    "suggestedKind": "other",
+    "suggestedCategories": [],
+    "likelyOpportunity": false,
+    "classification": "machine-suggested; human review required",
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-16T17:06:03.778Z",
+    "detailPageUrl": "https://ppmo.gov.np/content/13916/single-stage-two-envelope-dec/",
+    "bodyText": "SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n १ पुष, २०८३\n\n A\n\n A\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\r\n\r\n\n\r\n\r\n Works NCB 1s2e Changes\n\r\n\r\n\n सम्बन्धित सूचना\n\n विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
+    "documentLinks": [
+      {
+        "label": "SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)",
+        "url": "https://giwmscdnone.gov.np/media/files/sbd%20works%201s2e%20ncb%20(Revised%20December%202026)_ydpiize.docx"
+      },
+      {
+        "label": "Works NCB 1s2e Changes",
+        "url": "https://giwmscdnone.gov.np/media/files/Works%20NCB%201s2e%20Changes_zhv5rff.docx"
+      }
+    ]
+  },
+  {
+    "id": "00bf3343680117df22e2",
+    "title": "SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)",
+    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
+    "kind": "other",
+    "sourceId": "ppmo-bid-notices",
+    "sourceUrl": "https://ppmo.gov.np/content/13915/single-stage-single-envelope-without-qualification/",
+    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
+    "verification": "unverified",
+    "discoveredAt": "2026-12-16T17:05:56.759Z",
+    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
+    "suggestedKind": "other",
+    "suggestedCategories": [],
+    "likelyOpportunity": false,
+    "classification": "machine-suggested; human review required",
+    "detailStatus": "fetched",
+    "detailFetchedAt": "2026-12-16T17:06:05.431Z",
+    "detailPageUrl": "https://ppmo.gov.np/content/13915/single-stage-single-envelope-without-qualification/",
+    "bodyText": "SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n १ पुष, २०८३\n\n A\n\n A\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\r\n\r\n\n\r\n\r\n\n\r\n\r\n Works NCB 1s1e without qualification Changes\n\n सम्बन्धित सूचना\n\n विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
+    "documentLinks": [
+      {
+        "label": "SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)",
+        "url": "https://giwmscdnone.gov.np/media/files/SBD%20Works%20ncb%201s1e%20(Revised%20December%202026)_3hqtnbj.docx"
+      },
+      {
+        "label": "Works NCB 1s1e without qualification Changes",
+        "url": "https://giwmscdnone.gov.np/media/files/Works%20NCB%201s1e%20Changes_yoazaup.docx"
+      }
+    ]
+  },
+  {
     "id": "d3fba88038feef7d1bdb",
     "title": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/११/१३)",
     "issuer": "Public Procurement Monitoring Office, Government of Nepal",
@@ -1788,117 +1899,6 @@
     "detailPageUrl": "https://ppmo.gov.np/content/13276/show-cause-notice-on-contract-non-performance-and/",
     "bodyText": "Show Cause Notice on Contract Non-Performance and Proposed Termination\n\n Show Cause Notice on Contract Non-Performance and Proposed Termination\n\n ४ पुष, २०८२\n\n A\n\n A\n\n सम्बन्धित सूचना\n\n Preparation of Land Use Plan & Classification of Tumbewa Rural Municipality, Panchthar\n\n श्री बोदेबरसाईन नगरपालिका, नगर कार्यपालिकाको कार्यालय, सप्तरीको दरभाउपत्र आह्वान सम्बन्धी सूचना (मिति २०८३।०८।२५ गते)\n\n Consulting Services for Preparation of DPR Malhaniya School Building - जनकनन्दिनी गाउँपालिका\n\n श्री कृष्णपुर नगरपालिका, नगर कार्यपालिकाको कार्यालय, कञ्चनपुरको दरभाउपत्र आह्वान सम्बन्धी सूचना (मिति २०८३।०८।२५ गते)",
     "documentLinks": []
-  },
-  {
-    "id": "deb79ea9db2c72b67cc4",
-    "title": "विज्ञप्ति (मिति २०८३।०९।०१ गते)",
-    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
-    "kind": "other",
-    "sourceId": "ppmo-bid-notices",
-    "sourceUrl": "https://ppmo.gov.np/content/13918/release--dated-2083-09-01-/",
-    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
-    "verification": "unverified",
-    "discoveredAt": "2026-12-16T17:05:56.759Z",
-    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
-    "suggestedKind": "other",
-    "suggestedCategories": [],
-    "likelyOpportunity": false,
-    "classification": "machine-suggested; human review required",
-    "detailStatus": "fetched",
-    "detailFetchedAt": "2026-12-16T17:06:00.619Z",
-    "detailPageUrl": "https://ppmo.gov.np/content/13918/release--dated-2083-09-01-/",
-    "bodyText": "विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n १ पुष, २०८३\n\n A\n\n A\n\n सम्बन्धित सूचना\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
-    "documentLinks": []
-  },
-  {
-    "id": "bcd8ea6c4461f4057ae4",
-    "title": "SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)",
-    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
-    "kind": "other",
-    "sourceId": "ppmo-bid-notices",
-    "sourceUrl": "https://ppmo.gov.np/content/13917/single-stage-single-envelope-with-qualification/",
-    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
-    "verification": "unverified",
-    "discoveredAt": "2026-12-16T17:05:56.759Z",
-    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
-    "suggestedKind": "other",
-    "suggestedCategories": [],
-    "likelyOpportunity": false,
-    "classification": "machine-suggested; human review required",
-    "detailStatus": "fetched",
-    "detailFetchedAt": "2026-12-16T17:06:02.272Z",
-    "detailPageUrl": "https://ppmo.gov.np/content/13917/single-stage-single-envelope-with-qualification/",
-    "bodyText": "SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n १ पुष, २०८३\n\n A\n\n A\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\r\n\r\n\n\r\n\r\n Works NCB 1s1e with Qualification Changes\n\n सम्बन्धित सूचना\n\n विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
-    "documentLinks": [
-      {
-        "label": "SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)",
-        "url": "https://giwmscdnone.gov.np/media/files/sbd%20ncb%201s1e%20with%20qualification%20(Revised%20December%202026)_mgsdyzs.docx"
-      },
-      {
-        "label": "Works NCB 1s1e with Qualification Changes",
-        "url": "https://giwmscdnone.gov.np/media/files/Works%20NCB%201s1e%20with%20Qualification%20Changes_iqzm7yc.docx"
-      }
-    ]
-  },
-  {
-    "id": "a8868f63d4d41ec7b127",
-    "title": "SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)",
-    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
-    "kind": "other",
-    "sourceId": "ppmo-bid-notices",
-    "sourceUrl": "https://ppmo.gov.np/content/13916/single-stage-two-envelope-dec/",
-    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
-    "verification": "unverified",
-    "discoveredAt": "2026-12-16T17:05:56.759Z",
-    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
-    "suggestedKind": "other",
-    "suggestedCategories": [],
-    "likelyOpportunity": false,
-    "classification": "machine-suggested; human review required",
-    "detailStatus": "fetched",
-    "detailFetchedAt": "2026-12-16T17:06:03.778Z",
-    "detailPageUrl": "https://ppmo.gov.np/content/13916/single-stage-two-envelope-dec/",
-    "bodyText": "SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n १ पुष, २०८३\n\n A\n\n A\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\r\n\r\n\n\r\n\r\n Works NCB 1s2e Changes\n\r\n\r\n\n सम्बन्धित सूचना\n\n विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
-    "documentLinks": [
-      {
-        "label": "SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)",
-        "url": "https://giwmscdnone.gov.np/media/files/sbd%20works%201s2e%20ncb%20(Revised%20December%202026)_ydpiize.docx"
-      },
-      {
-        "label": "Works NCB 1s2e Changes",
-        "url": "https://giwmscdnone.gov.np/media/files/Works%20NCB%201s2e%20Changes_zhv5rff.docx"
-      }
-    ]
-  },
-  {
-    "id": "00bf3343680117df22e2",
-    "title": "SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)",
-    "issuer": "Public Procurement Monitoring Office, Government of Nepal",
-    "kind": "other",
-    "sourceId": "ppmo-bid-notices",
-    "sourceUrl": "https://ppmo.gov.np/content/13915/single-stage-single-envelope-without-qualification/",
-    "summary": "Discovered from an official PPMO listing. This may be a deadline extension, system announcement, addendum or procurement notice; classify and verify manually before treating it as an opportunity.",
-    "verification": "unverified",
-    "discoveredAt": "2026-12-16T17:05:56.759Z",
-    "listingPage": "https://ppmo.gov.np/category/bid-notices/?page=3",
-    "suggestedKind": "other",
-    "suggestedCategories": [],
-    "likelyOpportunity": false,
-    "classification": "machine-suggested; human review required",
-    "detailStatus": "fetched",
-    "detailFetchedAt": "2026-12-16T17:06:05.431Z",
-    "detailPageUrl": "https://ppmo.gov.np/content/13915/single-stage-single-envelope-without-qualification/",
-    "bodyText": "SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\n १ पुष, २०८३\n\n A\n\n A\n\n SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)\n\r\n\r\n\n\r\n\r\n\n\r\n\r\n Works NCB 1s1e without qualification Changes\n\n सम्बन्धित सूचना\n\n विज्ञप्ति (मिति २०८३।०९।०१ गते)\n\n SBD Procurement of Works, NCB, Single Stage:Single-Envelope (1S1E) With Qualification Requirement [Procurement of value upto NRs. 20 Million] (Revised on December 2026)\n\n SBD Procurement of Works, NCB, Single Stage:Two-Envelope [Procurement of value above NRs. 20 Million] (Revised on December 2026)\n\n The Consulting Services for Biddhyamandir Secondary School E-library building with smart Room of Baglung Municipality, Baglung",
-    "documentLinks": [
-      {
-        "label": "SBD Procurement of Works, NCB, Single Stage: Single-Envelope (without Qualification requirements for Procurement of value up to NRs. 20 Million] (Revised on December 2026)",
-        "url": "https://giwmscdnone.gov.np/media/files/SBD%20Works%20ncb%201s1e%20(Revised%20December%202026)_3hqtnbj.docx"
-      },
-      {
-        "label": "Works NCB 1s1e without qualification Changes",
-        "url": "https://giwmscdnone.gov.np/media/files/Works%20NCB%201s1e%20Changes_yoazaup.docx"
-      }
-    ]
   },
   {
     "id": "8fb89f3dfdfa9fc0bfbb",
